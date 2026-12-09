@@ -8,7 +8,7 @@
 ;; Created: 7 Aug 2017
 ;; Package-Requires: ((emacs "26.1"))
 ;; SPDX-License-Identifier: MIT
-;; Version: 6.3.3
+;; Version: 7.0.0
 
 ;;; Commentary:
 

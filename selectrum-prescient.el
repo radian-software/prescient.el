@@ -8,7 +8,7 @@
 ;; Created: 8 Dec 2019
 ;; Package-Requires: ((emacs "26.1") (prescient "6.1.0") (selectrum "3.1"))
 ;; SPDX-License-Identifier: MIT
-;; Version: 6.3.3
+;; Version: 7.0.0
 
 ;;; Commentary:
 

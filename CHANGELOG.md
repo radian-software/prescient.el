@@ -3,7 +3,7 @@
 All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog].
 
-## Unreleased
+## 7.0.0 (released 2026-12-09)
 ### Breaking changes
 * Support dropped for Emacs 25. Minimum version is now Emacs 26
   (released 2018-05-28).
